@@ -1,0 +1,25 @@
+src/
+ ├── app/
+ │   ├── page.js                # frontend page
+ │   ├── dashboard/page.js
+ │   ├── api/
+ │   │   └── ai/route.js        # API route
+ │
+ ├── components/               # reusable UI
+ │   └── Button.js
+ │
+ ├── controllers/              # request handling
+ │   └── aiController.js
+ │
+ ├── services/                 # business logic
+ │   └── aiService.js
+ │
+ ├── models/                   # database schema
+ │   └── User.js
+ │
+ ├── middleware/               # auth, validation
+ │   └── authMiddleware.js
+ │
+ ├── lib/                      # DB / OpenAI config
+ │   ├── db.js
+ │   └── openai.js
